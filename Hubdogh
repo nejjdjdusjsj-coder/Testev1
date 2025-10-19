@@ -1,0 +1,18 @@
+-- Main.lua
+-- Este é o arquivo principal que inicializa o Hub
+
+local base = "https://raw.githubusercontent.com/nejjdjdusjsj-coder/MeuHub/main/"
+
+-- Se fosse executor, poderia usar loadstring:
+-- loadstring(game:HttpGet(base.."UI.lua"))()
+-- loadstring(game:HttpGet(base.."Functions.lua"))()
+
+-- No Roblox Studio, só require ModuleScripts
+local UI = require(script:WaitForChild("UI"))
+local Functions = require(script:WaitForChild("Functions"))
+
+-- Inicializa a interface
+UI:Init()
+
+-- Inicializa funções (ex: teleport)
+Functions:Init(UI)
